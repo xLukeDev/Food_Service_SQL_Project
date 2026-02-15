@@ -1,0 +1,4 @@
+CREATE SEQUENCE s_GetUserID
+	START WITH 3 --Ostatni rekord to 3
+	INCREMENT BY 1
+	NO CACHE;
