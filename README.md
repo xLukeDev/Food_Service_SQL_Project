@@ -66,7 +66,7 @@ docker-compose up -d
 
 This will start a Microsoft SQL Server 2022 container with the following configuration:
 - Server port: 1433
-- SA password: TwojeHaslo123!
+- SA password: YourStrongPassword123!
 - Persistent data volume
 
 #### 2. Initialize the Database
@@ -75,12 +75,12 @@ Connect to the SQL Server instance and execute the initialization scripts in ord
 
 ```bash
 # Connect to the database
-docker exec -it mssql_server /opt/mssql-tools/bin/sqlcmd -S localhost -U sa -P 'TwojeHaslo123!'
+docker exec -it mssql_server /opt/mssql-tools/bin/sqlcmd -S localhost -U sa -P 'YourStrongPassword123!'
 
 # Or use any SQL client with connection string:
 # Server: localhost,1433
 # User: sa
-# Password: TwojeHaslo123!
+# Password: YourStrongPassword123!
 ```
 
 Execute the scripts:
@@ -141,11 +141,11 @@ The project includes Python scripts for database interaction:
 Create a `.env` file in the `Pyhton Scripts` directory with your database credentials:
 
 ```env
-DB_DRIVER=ODBC Driver 17 for SQL Server
+DB_DRIVER=ODBC Driver 18 for SQL Server -> U need to check your ODBC Driver version
 DB_SERVER=localhost,1433
 DB_NAME=YourDatabaseName
 DB_USER=sa
-DB_PASS=TwojeHaslo123!
+DB_PASS=YourStrongPassword123!
 ```
 
 #### Usage Example
@@ -209,7 +209,7 @@ docker-compose up -d
 
 To uruchomi kontener Microsoft SQL Server 2022 z następującą konfiguracją:
 - Port serwera: 1433
-- Hasło SA: TwojeHaslo123!
+- Hasło SA: YourStrongPassword123!
 - Trwały wolumin danych
 
 #### 2. Inicjalizacja Bazy Danych
@@ -218,12 +218,12 @@ Połącz się z instancją SQL Server i wykonaj skrypty inicjalizacyjne w kolejn
 
 ```bash
 # Połączenie z bazą danych
-docker exec -it mssql_server /opt/mssql-tools/bin/sqlcmd -S localhost -U sa -P 'TwojeHaslo123!'
+docker exec -it mssql_server /opt/mssql-tools/bin/sqlcmd -S localhost -U sa -P 'YourStrongPassword123!'
 
 # Lub użyj dowolnego klienta SQL z connection string:
 # Server: localhost,1433
 # User: sa
-# Password: TwojeHaslo123!
+# Password: YourStrongPassword123!
 ```
 
 Wykonaj skrypty:
@@ -284,11 +284,11 @@ Projekt zawiera skrypty Pythona do interakcji z bazą danych:
 Utwórz plik `.env` w katalogu `Pyhton Scripts` z danymi dostępowymi do bazy:
 
 ```env
-DB_DRIVER=ODBC Driver 17 for SQL Server
+DB_DRIVER=ODBC Driver 18 for SQL Server -> Sprawdz swoja wersje sterownika ODBC
 DB_SERVER=localhost,1433
 DB_NAME=NazwaTwojejBazyDanych
 DB_USER=sa
-DB_PASS=TwojeHaslo123!
+DB_PASS=YourStrongPassword123!
 ```
 
 #### Przykład Użycia
